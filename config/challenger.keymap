@@ -7,6 +7,8 @@
         ralt_rbracket_space: ralt_rbracket_space {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
+            wait-ms = <60>;
+            tap-ms = <60>;
 
             bindings
                 = <&kp RA(RBKT)>
