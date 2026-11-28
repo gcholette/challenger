@@ -6,53 +6,53 @@
     keymap {
         compatible = "zmk,keymap";
 
-        default_layer {
+        layer_0 {
+            bindings = <
+                            &kp ESC     &mt N6 N1   &mt N7 N2   &mt N8 N3   &mt N9 N4   &mt N0 N5   &mt LS(MINUS) MINUS
+                            &kp TAB     &kp P       &kp O       &kp E       &kp R       &kp T       &mt LS(EQUAL) EQUAL
+                            &kp ENTER   &kp A       &kp S       &kp D       &kp I       &lt 3 H     &mt LS(COMMA) COMMA
+                &to 4       &kp LSHFT   &kp Z       &kp C       &kp U       &kp N       &kp M       &mt LS(PERIOD) PERIOD
+                &kp PERIOD  &kp LCTRL   &kp LALT                &mo 2       &mo 1       &kp SPACE
+            >;
+        };
+
+        layer_1 {
+            bindings = <
+                            &trans      &kp LBKT    &kp RBKT    &kp BSLH    &kp NUBS    &kp SQT     &trans
+                            &trans      &kp Q       &kp W       &kp F       &kp X       &kp Y       &trans
+                            &kp BSPC    &kp SEMI    &kp L       &kp K       &kp J       &kp G       &trans
+                &trans      &trans      &kp SLASH   &kp LS(COMMA)           &kp LS(PERIOD)          &kp V       &kp B       &trans
+                &trans      &trans      &trans                  &trans      &trans      &kp SPACE
+            >;
+        };
+
+        layer_2 {
+            bindings = <
+                            &studio_unlock          &trans      &trans      &trans      &trans      &trans      &trans
+                            &ext_power EP_TOG       &trans      &trans      &kp UP      &trans      &trans      &trans
+                            &kp BSPC    &kp LC(A)   &kp LEFT    &kp DOWN    &kp RIGHT   &trans      &trans
+                &kp C_VOLUME_UP         &trans      &kp LC(Z)   &kp LC(X)   &kp LC(C)   &kp LC(V)   &trans      &trans
+                &kp C_VOLUME_DOWN       &kp LGUI    &trans      &trans      &trans      &kp SPACE
+            >;
+        };
+
+        layer_3 {
+            bindings = <
+                            &trans      &mt LS(N6) LS(N1)       &mt LS(N7) LS(N2)       &mt LS(N8) LS(N3)       &mt LS(N9) LS(N4)       &mt LS(N0) LS(N5)       &none
+                            &trans      &kp RA(N9)  &kp RA(N0)  &kp GRAVE   &kp LS(GRAVE)           &kp RA(RBKT)            &none
+                            &kp BSPC    &kp LS(N9)  &kp LS(N0)  &kp SEMI    &kp LS(SEMI)            &trans      &none
+                &trans      &trans      &kp RA(N7)  &kp RA(N8)  &kp RA(COMMA)           &kp RA(PERIOD)          &trans      &none
+                &trans      &trans      &trans                  &trans      &trans      &trans
+            >;
+        };
+
+        layer_4 {
             bindings = <
                             &kp ESC     &kp N1      &kp N2      &kp N3      &kp N4      &kp N5      &kp N6
-                            &kp TAB     &kp Q       &kp W       &kp E       &kp R       &kp T       &kp N7
-                            &kp CAPS    &kp A       &kp S       &kp D       &kp F       &kp G       &kp N8
-                &none       &kp LSHFT   &kp Z       &kp X       &kp C       &kp V       &kp B       &kp N9
-                &none       &kp LCTRL   &kp LALT                &mo 2       &mo 1       &kp SPACE
-            >;
-        };
-
-        second {
-            bindings = <
-                            &kp GRAVE   &trans      &trans      &trans      &trans      &trans      &trans
-                            &trans      &kp P       &kp O       &kp I       &kp U       &kp Y       &kp EQUAL
-                            &trans      &kp SEMI    &kp L       &kp K       &kp J       &kp H       &kp MINUS
-                &trans      &trans      &kp SLASH   &kp PERIOD  &kp COMMA   &kp M       &kp N       &kp N0
-                &trans      &trans      &trans                  &trans      &trans      &kp ENTER
-            >;
-        };
-
-        third {
-            bindings = <
-                            &studio_unlock &kp F1   &kp F2      &kp F3      &kp F4      &kp F5      &kp F6
-                            &ext_power EP_TOG &trans &trans     &trans      &trans      &kp F12     &kp F7
-                            &trans      &trans      &trans      &trans      &trans      &kp F11     &kp F8
-                &kp F9      &trans      &trans      &trans      &trans      &trans      &kp F10     &kp F9
-                &kp LGUI    &trans      &trans                  &trans      &trans      &trans
-            >;
-        };
-        
-        fourth {
-            bindings = <
-                            &trans      &trans      &trans      &trans      &trans      &trans      &trans
-                            &trans      &trans      &trans      &trans      &trans      &trans      &trans
-                            &trans      &trans      &trans      &trans      &trans      &trans      &trans
-                &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans
-                &trans      &trans      &trans                  &trans      &trans      &trans
-            >;
-        };
-
-        fifth {
-            bindings = <
-                            &trans      &trans      &trans      &trans      &trans      &trans      &trans
-                            &trans      &trans      &trans      &trans      &trans      &trans      &trans
-                            &trans      &trans      &trans      &trans      &trans      &trans      &trans
-                &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans
-                &trans      &trans      &trans                  &trans      &trans      &trans
+                            &trans      &none       &none       &none       &none       &none       &kp N7
+                            &trans      &kp H       &kp J       &kp K       &kp L       &none       &kp N8
+                &to 0       &trans      &none       &none       &none       &none       &none       &kp N9
+                &to 0       &trans      &trans                  &trans      &trans      &trans
             >;
         };
     };
