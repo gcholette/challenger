@@ -3,6 +3,18 @@
 #include <dt-bindings/zmk/ext_power.h>
 
 / {
+    macros {
+        ralt_rbracket_space: ralt_rbracket_space {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+
+            bindings
+                = <&kp RA(RBKT)>
+                , <&kp SPACE>
+                ;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -39,7 +51,7 @@
         layer_3 {
             bindings = <
                             &trans      &mt LS(N6) LS(N1)       &mt LS(N7) LS(N2)       &mt LS(N8) LS(N3)       &mt LS(N9) LS(N4)       &mt LS(N0) LS(N5)       &none
-                            &trans      &kp RA(N9)  &kp RA(N0)  &kp GRAVE   &kp LS(GRAVE)           &kp RA(RBKT)            &none
+                            &trans      &kp RA(N9)  &kp RA(N0)  &kp GRAVE   &kp LS(GRAVE)           &ralt_rbracket_space            &none
                             &kp BSPC    &kp LS(N9)  &kp LS(N0)  &kp SEMI    &kp LS(SEMI)            &trans      &none
                 &trans      &trans      &kp RA(N7)  &kp RA(N8)  &kp RA(COMMA)           &kp RA(PERIOD)          &trans      &none
                 &trans      &trans      &trans                  &trans      &trans      &trans
