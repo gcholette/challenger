@@ -169,7 +169,7 @@
         layer_5 {
             bindings = <
                             &kp ESC     &kp N1      &kp N2      &kp N3      &kp N4      &kp N5      &kp N6
-                            &trans      &none       &none       &none       &UP       &none       &kp N7
+                            &trans      &none       &none       &none       &kp UP       &none       &kp N7
                             &trans      &kp H       &kp LEFT       &kp DOWN       &kp RIGHT       &none       &kp N8
                 &to 0       &trans      &none       &none       &none       &none       &none       &kp N9
                 &to 0       &trans      &trans                  &trans      &trans      &trans
