@@ -10,14 +10,88 @@
             timeout-ms = <50>;
             key-positions = <8 9>;
             bindings = <&kp Q>;
-            layers = <4>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
         };
 
         combo_w {
             timeout-ms = <50>;
-            key-positions = <8 9>;
+            key-positions = <9 10>;
             bindings = <&kp W>;
-            layers = <4>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_y {
+            timeout-ms = <50>;
+            key-positions = <10 11>;
+            bindings = <&kp Y>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_l {
+            timeout-ms = <50>;
+            key-positions = <15 16>;
+            bindings = <&kp L>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_k {
+            timeout-ms = <50>;
+            key-positions = <16 17>;
+            bindings = <&kp K>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_f {
+            timeout-ms = <50>;
+            key-positions = <17 18>;
+            bindings = <&kp F>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_j {
+            timeout-ms = <50>;
+            key-positions = <18 19>;
+            bindings = <&kp J>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_x {
+            timeout-ms = <50>;
+            key-positions = <23 24>;
+            bindings = <&kp X>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_v {
+            timeout-ms = <50>;
+            key-positions = <24 25>;
+            bindings = <&kp V>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_g {
+            timeout-ms = <50>;
+            key-positions = <25 26>;
+            bindings = <&kp G>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
+        };
+
+        combo_b {
+            timeout-ms = <50>;
+            key-positions = <26 27>;
+            bindings = <&kp B>;
+            layers = <0>;
+            require-prior-idle-ms = <150>;
         };
     };
 
