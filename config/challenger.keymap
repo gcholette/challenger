@@ -100,14 +100,24 @@
     };
 
     macros {
-        ralt_rbracket_space: ralt_rbracket_space {
+        tilde: tilde {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <60>;
             tap-ms = <60>;
-
             bindings
                 = <&kp RA(RBKT)>
+                , <&kp SPACE>
+                ;
+        };
+
+        caret: caret {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <50>;
+            tap-ms = <50>;
+            bindings
+                = <&kp LBKT>
                 , <&kp SPACE>
                 ;
         };
@@ -139,7 +149,7 @@
         layer_2 {
             bindings = <
                             &studio_unlock          &trans      &trans      &trans      &trans      &trans      &trans
-                            &ext_power EP_TOG       &trans      &trans      &kp UP      &trans      &trans      &trans
+                            &trans       &trans      &trans      &kp UP      &trans      &trans      &trans
                             &kp BSPC    &kp LC(A)   &kp LEFT    &kp DOWN    &kp RIGHT   &trans      &trans
                 &kp C_VOLUME_UP         &trans      &kp LC(Z)   &kp LC(X)   &kp LC(C)   &kp LC(V)   &trans      &trans
                 &kp C_VOLUME_DOWN       &kp LGUI    &trans      &trans      &trans      &kp SPACE
@@ -149,9 +159,9 @@
         layer_3 {
             bindings = <
                             &trans      &mt LS(N6) LS(N1)       &mt LS(N7) LS(N2)       &mt LS(N8) LS(N3)       &mt LS(N9) LS(N4)       &mt LS(N0) LS(N5)       &none
-                            &trans      &kp RA(N9)  &kp RA(N0)  &kp GRAVE   &kp LS(GRAVE)           &ralt_rbracket_space            &none
+                            &trans      &kp RA(N9)  &kp RA(N0)  &kp GRAVE   &kp LS(GRAVE)           &tilde            &none
                             &kp BSPC    &kp LS(N9)  &kp LS(N0)  &kp SEMI    &kp LS(SEMI)            &trans      &none
-                &trans      &trans      &kp RA(N7)  &kp RA(N8)  &kp RA(COMMA)           &kp RA(PERIOD)          &trans      &none
+                &trans      &trans      &kp RA(N7)  &kp RA(N8)  &kp RA(COMMA)           &kp RA(PERIOD)          &caret      &none
                 &trans      &trans      &trans                  &trans      &trans      &trans
             >;
         };
