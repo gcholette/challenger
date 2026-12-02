@@ -128,10 +128,10 @@
 
         layer_0 {
             bindings = <
-                            &kp ESC     &mt N6 N1   &mt N7 N2   &mt N8 N3   &mt N9 N4   &mt N0 N5   &none
-                            &kp TAB     &kp P       &kp O       &kp E       &kp R       &kp T       &none
-                            &kp BSPC   &kp A       &kp S       &kp D       &kp I       &lt 3 H     &none
-                &to 4       &sk LSHFT   &kp Z       &kp C       &kp U       &kp N       &kp M       &kp ENTER
+                            &kp ESC     &mt N6 N1   &mt N7 N2   &mt N8 N3   &mt N9 N4   &mt N0 N5   &mt LS(MINUS) MINUS
+                            &kp TAB     &kp P       &kp O       &kp E       &kp R       &kp T       &mt LS(EQUAL) EQUAL
+                            &kp ENTER   &kp A       &kp S       &kp D       &kp I       &lt 3 H     &mt LS(COMMA) COMMA
+                &to 4       &sk LSHFT   &kp Z       &kp C       &kp U       &kp N       &kp M       &mt LS(PERIOD) PERIOD
                 &to 5       &kp LCTRL   &kp LALT                &mo 2       &mo 1       &kp SPACE
             >;
         };
